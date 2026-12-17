@@ -7843,6 +7843,136 @@
         }
       }
     },
+    "/ 100 · Zone %@" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "/ 100 · Sone %@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "/ 100 · Zone %@"
+          }
+        }
+      }
+    },
     "%.2f U" : {
       "comment" : "Insulin amount in units in the meal-time reminder summary",
       "localizations" : {
@@ -7867,7 +7997,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%.2f IE"
+            "value" : "%.2f E"
           }
         },
         "es" : {
@@ -26381,6 +26511,142 @@
         }
       }
     },
+    "00–24 h · %@–%@" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "00–24 t · %1$@–%2$@"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "00–24 h · %1$@–%2$@"
+          }
+        }
+      }
+    },
     "0.1 U and over" : {
       "comment" : "Name to display for the 0.1 U and over threshold in the bolus display settings.",
       "localizations" : {
@@ -27304,6 +27570,267 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "2 U"
+          }
+        }
+      }
+    },
+    "2 W" : {
+      "comment" : "Abbreviation for two weeks",
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2 U"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2 W"
+          }
+        }
+      }
+    },
+    "2-Week" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "2-Uker"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "2-Week"
           }
         }
       }
@@ -33856,6 +34383,136 @@
         }
       }
     },
+    "Above" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Over"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Powyżej"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above"
+          }
+        }
+      }
+    },
     "Above %@" : {
       "localizations" : {
         "bg" : {
@@ -34249,6 +34906,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "高於範圍"
+          }
+        }
+      }
+    },
+    "Above range" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Over målområde"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Powyżej zakresu"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Above range"
           }
         }
       }
@@ -47495,7 +48282,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Toutes les données de glucose, d'insuline et de glucides. Tous les paramètres de thérapie (basal, ISF, ratio Insuline/Glucides, cibles de glucose. Votre URL Nightscout et votre jeton d'API. Vos identifiants Tidepool. Les secrets de la commande à distance et les clés APNS. Les données de localisation. Les journaux ne sont jamais envoyés automatiquement ; leur partage reste une action initiée par l'utilisateur."
+            "value" : "Toutes les données de glucose, d’insuline et de glucides. Tous les réglages de thérapie (profil basal, sensibilités à l’insuline – ISF, ratios Insuline/Glucides, cibles de glucose). Votre URL Nightscout et votre jeton d'API. Vos identifiants Tidepool. Les secrets de commande à distance et les clés APNS. Les données de localisation. Les logs ne sont jamais envoyés automatiquement ; leur partage reste une action initiée par l'utilisateur."
           }
         },
         "he" : {
@@ -47612,8 +48399,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All glucose, insulin, and carb data. All therapy settings (basal, ISF, carb ratio, glucose targets). Your Nightscout URL and API token. Your Tidepool credentials. Remote-command secrets and APNS keys. Location data. Your logs are never sent automatically."
+            "state" : "translated",
+            "value" : "Alle Glukose-, Insulin- und Kohlenhydrat-Daten. Alle Therapieeinstellungen (Basal, ISF, Kohlenhydratfaktoren, Glukoseziele). Deine Nightscout-URL und API-Token. Deine Tidepool-Anmeldeinformationen. Remote-Command-Secrets und APNS-Schlüssel. Standortdaten. Deine Logs werden nie automatisch versendet."
           }
         },
         "es" : {
@@ -47624,8 +48411,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All glucose, insulin, and carb data. All therapy settings (basal, ISF, carb ratio, glucose targets). Your Nightscout URL and API token. Your Tidepool credentials. Remote-command secrets and APNS keys. Location data. Your logs are never sent automatically."
+            "state" : "translated",
+            "value" : "Toutes les données de glucose, d’insuline et de glucides. Tous les réglages de thérapie (profil basal, sensibilités à l’insuline – ISF, ratios Insuline/Glucides, cibles de glucose). Votre URL Nightscout et votre jeton d’API. Vos identifiants Tidepool. Les secrets des commandes à distance et les clés APNS. Les données de localisation. Vos logs ne sont jamais envoyés automatiquement."
           }
         },
         "he" : {
@@ -47660,8 +48447,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All glucose, insulin, and carb data. All therapy settings (basal, ISF, carb ratio, glucose targets). Your Nightscout URL and API token. Your Tidepool credentials. Remote-command secrets and APNS keys. Location data. Your logs are never sent automatically."
+            "state" : "translated",
+            "value" : "Wszelkie dane dotyczące poziomu glikemii, insuliny i węglowodanów. Wszystkie ustawienia terapii (dawka podstawowa, współczynnik wrażliwości na insulinę – ISF, przelicznik węglowodanowy, docelowe poziomy glikemii). Twój adres URL oraz token API systemu Nightscout. Dane logowania do serwisu Tidepool. Klucze do zdalnego wydawania poleceń oraz klucze APNS. Dane o lokalizacji. Twoje dzienniki nigdy nie są wysyłane automatycznie."
           }
         },
         "pt-PT" : {
@@ -47714,8 +48501,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All glucose, insulin, and carb data. All therapy settings (basal, ISF, carb ratio, glucose targets). Your Nightscout URL and API token. Your Tidepool credentials. Remote-command secrets and APNS keys. Location data. Your logs are never sent automatically."
+            "state" : "translated",
+            "value" : "所有血糖、胰島素和碳水化合物資料。所有治療設定（基礎率、ISF、碳水化合物比例、血糖目標）。您的 Nightscout URL 和 API 權杖。您的 Tidepool 登入憑證。遠端命令密鑰和 APNS 金鑰。位置資料。您的紀錄絕不會自動傳送。"
           }
         }
       }
@@ -47976,8 +48763,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All Logs"
+            "state" : "translated",
+            "value" : "全部日志"
           }
         },
         "zh-Hant" : {
@@ -48504,8 +49291,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "All starts are paused."
+            "state" : "translated",
+            "value" : "所有启动都已暂停。"
           }
         },
         "zh-Hant" : {
@@ -51799,8 +52586,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Already in the layout"
+            "state" : "translated",
+            "value" : "已经在版面"
           }
         },
         "zh-Hant" : {
@@ -52593,8 +53380,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Also Sent"
+            "state" : "translated",
+            "value" : "也已发送"
           }
         },
         "zh-Hant" : {
@@ -54449,7 +55236,7 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Amy"
           }
         },
@@ -55544,7 +56331,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les données de diagnostic de l’app nous aident à améliorer sa stabilité, garantir la sécurité de tous les utilisateurs et nous permettent d’identifier rapidement les problèmes critiques pour les résoudre."
+            "value" : "Les données de diagnostic de l’application — basées uniquement sur les rapports de plantage — nous aident à améliorer sa stabilité, à garantir la sécurité de tous les utilisateurs et à identifier et résoudre rapidement les problèmes critiques."
           }
         },
         "he" : {
@@ -58379,8 +59166,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Ask on Discord"
+            "state" : "translated",
+            "value" : "在 Discord 上提问"
           }
         },
         "zh-Hant" : {
@@ -58509,8 +59296,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Ask on Facebook"
+            "state" : "translated",
+            "value" : "在 Facebook 上询问"
           }
         },
         "zh-Hant" : {
@@ -58899,8 +59686,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "At those times the profile active before stays active until the next scheduled start."
+            "state" : "translated",
+            "value" : "在这些时候，个人资料激活之前一直处于活动状态，直到下一个预定的开始。"
           }
         },
         "zh-Hant" : {
@@ -64941,6 +65728,136 @@
         }
       }
     },
+    "Avg TDD" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Snitt TDD"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Śr. DDI"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Avg TDD"
+          }
+        }
+      }
+    },
     "Avg. Glucose:" : {
       "comment" : "Stats banner label",
       "localizations" : {
@@ -66663,6 +67580,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "背景"
+          }
+        }
+      }
+    },
+    "Band" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Intervall"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Band"
           }
         }
       }
@@ -69961,6 +71008,136 @@
         }
       }
     },
+    "Below" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Under"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poniżej"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below"
+          }
+        }
+      }
+    },
     "Below %@" : {
       "localizations" : {
         "bg" : {
@@ -70352,6 +71529,136 @@
         }
       }
     },
+    "Below range" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Under målområde"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poniżej zakresu"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Below range"
+          }
+        }
+      }
+    },
     "Beta (TestFlight) Expires" : {
       "localizations" : {
         "bg" : {
@@ -70600,8 +71907,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "BG"
+            "state" : "translated",
+            "value" : "血糖"
           }
         },
         "zh-Hant" : {
@@ -72726,6 +74033,136 @@
         }
       }
     },
+    "Bolus (U/day)" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus (E/dag)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bolus (j/dzień)"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Bolus (U/day)"
+          }
+        }
+      }
+    },
     "Bolus amount (units of insulin)?" : {
       "localizations" : {
         "bg" : {
@@ -74548,8 +75985,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus Failed"
+            "state" : "translated",
+            "value" : "大剂量输注失败"
           }
         },
         "zh-Hant" : {
@@ -76141,8 +77578,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Bolus, carb and meal entries, overrides and temp targets."
+            "state" : "translated",
+            "value" : "大剂量注射、碳水和膳食条目、覆盖和温度目标。"
           }
         },
         "zh-Hant" : {
@@ -77322,7 +78759,7 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Bryce"
           }
         },
@@ -77452,7 +78889,7 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "Build"
           }
         },
@@ -81816,14 +83253,144 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Carb Ratio"
+            "state" : "translated",
+            "value" : "碳水化合物系数"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "碳水化合物比例"
+          }
+        }
+      }
+    },
+    "Carb ratio (%@)" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Karbohydratforhold (%@)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Współczynnik węglowodanów (%@)"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Carb ratio (%@)"
           }
         }
       }
@@ -85240,6 +86807,136 @@
         }
       }
     },
+    "CGM active" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM aktiv"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CGM aktywny"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "CGM active"
+          }
+        }
+      }
+    },
     "CGM Address" : {
       "localizations" : {
         "bg" : {
@@ -85358,8 +87055,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Address"
+            "state" : "translated",
+            "value" : "CGM 地址"
           }
         },
         "zh-Hant" : {
@@ -86008,8 +87705,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM Logs"
+            "state" : "translated",
+            "value" : "CGM 日志"
           }
         },
         "zh-Hant" : {
@@ -86798,8 +88495,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "CGM: %1$@ · Pump: %2$@ · iPhone: %3$@"
+            "state" : "translated",
+            "value" : "CGM: %1$@ ·泵: %2$@ ·iPhone: %3$@"
           }
         },
         "zh-Hant" : {
@@ -87883,8 +89580,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Change Screenshots"
+            "state" : "translated",
+            "value" : "更改屏幕截图"
           }
         },
         "zh-Hant" : {
@@ -88013,8 +89710,8 @@
         },
         "zh-Hans" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Changes the size of the current glucose reading and its trend arrow on the Simple Lock Screen widget. The delta and the time of the last reading are not affected."
+            "state" : "translated",
+            "value" : "更改当前血糖读数及其在简单锁屏部件上的趋势箭头的大小。 三角洲和最后一读时间不受影响。"
           }
         },
         "zh-Hant" : {
@@ -103536,8 +105233,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. A minimal daily version check is still sent either way — see \"Anonymous telemetry\" below. Changes take effect immediately."
+            "state" : "translated",
+            "value" : "Absturzberichte und anonyme Nutzungstelemetrie sind standardmäßig aktiviert. Nutze die Diagnose-Auswahl oben, um dies abzulehnen: Wähle „Nur Absturzberichte“, um Absturzberichte beizubehalten, aber die Telemetrie zu deaktivieren, oder „Freigabe deaktivieren“, um beides auszuschalten. \nDurch die tägliche Versionsprüfung wird zwangsläufig aber nur ein Minimum an Daten versendet — siehe \"Anonyme Telemetrie\" weiter unten.\nÄnderungen wirken sich sofort aus."
           }
         },
         "es" : {
@@ -103548,8 +105245,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. A minimal daily version check is still sent either way — see \"Anonymous telemetry\" below. Changes take effect immediately."
+            "state" : "translated",
+            "value" : "Les rapports de plantage et la télémétrie d'usage anonyme sont activés par défaut. Pour les désactiver, utilisez le sélecteur de partage des diagnostics ci-dessus : choisissez « Rapports de plantage uniquement » pour conserver les rapports de plantage mais désactiver la télémétrie, ou « Désactiver le partage » pour désactiver les deux. Une vérification minimale de la version est envoyée quotidiennement dans les deux cas – voir « Télémétrie anonyme » ci-dessous. Les changements prennent effet immédiatement."
           }
         },
         "he" : {
@@ -103584,8 +105281,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. A minimal daily version check is still sent either way — see \"Anonymous telemetry\" below. Changes take effect immediately."
+            "state" : "translated",
+            "value" : "Raportowanie awarii i anonimowa telemetria użytkowania są domyślnie włączone. Aby zrezygnować z tej opcji, skorzystaj z powyższego selektora udostępniania danych diagnostycznych: wybierz „Tylko raporty awarii”, aby zachować raportowanie awarii, ale wyłączyć telemetrię, lub „Wyłącz udostępnianie”, aby wyłączyć obie opcje. Minimalna, codzienna kontrola wersji jest nadal wysyłana w obie strony — patrz „Anonimowa telemetria” poniżej. Zmiany wchodzą w życie natychmiast."
           }
         },
         "pt-PT" : {
@@ -103638,8 +105335,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Crash reporting and anonymous usage telemetry are enabled by default. Use the diagnostics-sharing chooser above to opt out: pick \"Crash Reports Only\" to keep crash reporting but disable telemetry, or \"Disable Sharing\" to turn off both. A minimal daily version check is still sent either way — see \"Anonymous telemetry\" below. Changes take effect immediately."
+            "state" : "translated",
+            "value" : "當機回報和匿名使用狀況遙測資料預設為啟用。請使用上方的診斷資料分享選項取消分享：選擇「僅回報當機」以保留當機回報功能並停用遙測資料，或選擇「停用分享」以關閉兩者。無論選擇哪一項，仍會每天傳送最少量的版本檢查資料 — 請參閱下方的「匿名遙測資料」。變更會立即生效。"
           }
         }
       }
@@ -107860,6 +109557,266 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "每日血糖百分位數圖表"
+          }
+        }
+      }
+    },
+    "Daily Glucose Profiles" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daglige glukoseprofiler"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Dzienne profile glikemii"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Glucose Profiles"
+          }
+        }
+      }
+    },
+    "Daily Pattern" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Daglig mønster"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codzienny schemat"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Daily Pattern"
           }
         }
       }
@@ -135668,7 +137625,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "geschätzter HbA1c"
+            "value" : "eA1C"
           }
         },
         "es" : {
@@ -135798,7 +137755,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "geschätzter HbA1c/GMI Anzeigeeinheit"
+            "value" : "eA1C/GMI Anzeigeeinheit"
           }
         },
         "es" : {
@@ -146733,7 +148690,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Point final"
+            "value" : "Point de terminaison"
           }
         },
         "he" : {
@@ -168472,6 +170429,7 @@
     },
     "Generated by Trio" : {
       "comment" : "The name of the app.",
+      "extractionState" : "stale",
       "localizations" : {
         "bg" : {
           "stringUnit" : {
@@ -168597,6 +170555,142 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "由 Trio 產生"
+          }
+        }
+      }
+    },
+    "Generated by Trio · Page %lld of %lld" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Generert av Trio · Side %1$lld av %2$lld"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wygenerowane przez Trio · Strona %1$lld %2$lld"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Generated by Trio · Page %1$lld of %2$lld"
           }
         }
       }
@@ -169777,6 +171871,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "葡萄糖"
+          }
+        }
+      }
+    },
+    "Glucose (%@)" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glukose (%@)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glikemia: (%@)"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Glucose (%@)"
           }
         }
       }
@@ -196134,6 +198358,136 @@
         }
       }
     },
+    "Insulin & Looping" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Insulina i pętla"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Insulin & Looping"
+          }
+        }
+      }
+    },
     "Insulin Chart Type" : {
       "localizations" : {
         "bg" : {
@@ -215331,6 +217685,136 @@
         }
       }
     },
+    "Loop active" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Loop aktiv"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Pętla aktywna"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Loop active"
+          }
+        }
+      }
+    },
     "Loop Age" : {
       "comment" : "Minutes since the last loop",
       "localizations" : {
@@ -221138,6 +223622,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "手動基礎率 %@ "
+          }
+        }
+      }
+    },
+    "Manual boluses" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Manuell bolus"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ręczne bolusy"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Manual boluses"
           }
         }
       }
@@ -229948,6 +232562,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "餐點"
+          }
+        }
+      }
+    },
+    "Mean" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Gjennomsnitt"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Mean"
           }
         }
       }
@@ -241448,8 +244192,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No crash reports or usage data. A minimal daily version check is still sent."
+            "state" : "translated",
+            "value" : "Keine Absturzberichte oder Nutzungsdaten. Durch die tägliche Versionsprüfung wird nur das Minimum an Daten versendet."
           }
         },
         "es" : {
@@ -241460,8 +244204,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No crash reports or usage data. A minimal daily version check is still sent."
+            "state" : "translated",
+            "value" : "Aucun rapport de plantage ni donnée d'utilisation. Une vérification minimale de la version est tout de même envoyée."
           }
         },
         "he" : {
@@ -241496,8 +244240,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No crash reports or usage data. A minimal daily version check is still sent."
+            "state" : "translated",
+            "value" : "Brak raportów o awariach czy danych o użytkowaniu. Wysyłane jest jedynie minimalne codzienne sprawdzenie wersji."
           }
         },
         "pt-PT" : {
@@ -241550,8 +244294,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "No crash reports or usage data. A minimal daily version check is still sent."
+            "state" : "translated",
+            "value" : "不會傳送當機回報或使用資料。仍會每天傳送最少量的版本檢查資料。"
           }
         }
       }
@@ -248403,6 +251147,136 @@
         }
       }
     },
+    "Not medical advice. Discuss any therapy changes with your care team." : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ikke medisinske råd. Drøft eventuelle endringer i behandlingen med behandlingsteamet ditt."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "To nie jest porada medyczna. Wszelkie zmiany w terapii należy omówić ze swoim zespołem medycznym."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Not medical advice. Discuss any therapy changes with your care team."
+          }
+        }
+      }
+    },
     "Not paired yet" : {
       "extractionState" : "manual",
       "localizations" : {
@@ -254710,6 +257584,136 @@
         }
       }
     },
+    "of which SMB" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "hvorav SMB"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "w tym SMB"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "of which SMB"
+          }
+        }
+      }
+    },
     "Off" : {
       "comment" : "Notification Setting Status is Off",
       "localizations" : {
@@ -255254,8 +258258,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once a day (or after a new build is installed), Trio sends a small JSON object to a self-hosted endpoint maintained by the Trio team and hosted in the European Union. No third-party analytics service is involved."
+            "state" : "translated",
+            "value" : "Einmal pro Tag (oder nachdem ein neuer Build installiert wurde), sendet Trio ein kleines JSON-Objekt an einen selbst gehosteten Endpunkt, der vom Trio-Team betreut und in der Europäischen Union gehostet wird. Es ist kein Analysedienst Dritter beteiligt."
           }
         },
         "es" : {
@@ -255266,8 +258270,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once a day (or after a new build is installed), Trio sends a small JSON object to a self-hosted endpoint maintained by the Trio team and hosted in the European Union. No third-party analytics service is involved."
+            "state" : "translated",
+            "value" : "Une fois par jour (ou après l'installation d’une nouvelle version), Trio envoie un petit objet JSON à un point d’accès auto-hébergé, maintenu par l'équipe Trio et hébergé dans l’[Union européenne. Aucun service d’analyse tiers n’est impliqué."
           }
         },
         "he" : {
@@ -255302,8 +258306,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once a day (or after a new build is installed), Trio sends a small JSON object to a self-hosted endpoint maintained by the Trio team and hosted in the European Union. No third-party analytics service is involved."
+            "state" : "translated",
+            "value" : "Raz dziennie (lub po zainstalowaniu nowej wersji) Trio wysyła niewielki obiekt JSON do punktu końcowego utrzymywanego przez zespół Trio i hostowanego na terenie Unii Europejskiej. W procesie tym nie uczestniczą żadne zewnętrzne serwisy analityczne."
           }
         },
         "pt-PT" : {
@@ -255356,8 +258360,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Once a day (or after a new build is installed), Trio sends a small JSON object to a self-hosted endpoint maintained by the Trio team and hosted in the European Union. No third-party analytics service is involved."
+            "state" : "translated",
+            "value" : "每天一次（或安裝新版後），Trio 會將一個小型 JSON 物件傳送至由 Trio 團隊維護、託管於歐盟的自架端點。此過程不會使用任何第三方分析服務。"
           }
         }
       }
@@ -256139,6 +259143,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "有一張螢幕截圖無法讀取。請重新選取，或將其略過。"
+          }
+        }
+      }
+    },
+    "One-Page Overview" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Oversikt på én side"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "One-Page Overview"
           }
         }
       }
@@ -264819,6 +267953,526 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "𝑷 = 蛋白質(g) × 40%"
+          }
+        }
+      }
+    },
+    "P10" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P10"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P10"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P10"
+          }
+        }
+      }
+    },
+    "P25" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P25"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P25"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P25"
+          }
+        }
+      }
+    },
+    "P75" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P75"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P75"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P75"
+          }
+        }
+      }
+    },
+    "P90" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P90"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "P90"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "P90"
           }
         }
       }
@@ -274751,8 +278405,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Problem reports"
+            "state" : "translated",
+            "value" : "Problemberichte"
           }
         },
         "es" : {
@@ -274763,8 +278417,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Problem reports"
+            "state" : "translated",
+            "value" : "Signalements de problèmes"
           }
         },
         "he" : {
@@ -274799,8 +278453,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Problem reports"
+            "state" : "translated",
+            "value" : "Raporty błędów"
           }
         },
         "pt-PT" : {
@@ -274853,8 +278507,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Problem reports"
+            "state" : "translated",
+            "value" : "問題回報"
           }
         }
       }
@@ -298381,6 +302035,136 @@
         }
       }
     },
+    "Scheduled basal (U/h)" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Planlagt basal (E/t)"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zaplanowana dawka podstawowa (U/h)"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Scheduled basal (U/h)"
+          }
+        }
+      }
+    },
     "Scheduled Basal Rate" : {
       "localizations" : {
         "bg" : {
@@ -309620,8 +313404,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Settings → Report a Problem is separate from telemetry, and it only sends when you fill in the form and tap send. A report can include your logs, which do contain glucose, insulin, carbs, and your therapy settings, along with any screenshots you attach and, unless you stay anonymous, the contact details you fill in. Reports go to a support server run by the Trio team in the European Union, are kept for 90 days at most and then deleted automatically. You can also delete one yourself at any time under Sent Reports."
+            "state" : "translated",
+            "value" : "\"Einstellungen\" → \"Ein Problem melden\" ist unabhängig von der Telemetrie, und es wird nur gesendet, wenn du das Formular ausfüllst und auf Absenden tippst. Ein Bericht kann deine Logs enthalten, die Glukose-, Insulin- und Kohlenhydrat-Daten sowie deine Therapieeinstellungen enthalten, zusammen mit allen von dir angehängten Screenshots und, sofern du nicht anonym bleiben möchtest, die Kontaktdaten, die du eingibst. Die versendeten Berichte gehen an einen Support-Server, der vom Trio-Team in der Europäischen Union betrieben wird. Dort werden die Berichte höchstens 90 Tage aufbewahrt und dann automatisch gelöscht. Du kannst diese Berichte auch jederzeit selbst unter \"Gesendete Berichte\" löschen."
           }
         },
         "es" : {
@@ -309632,8 +313416,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Settings → Report a Problem is separate from telemetry, and it only sends when you fill in the form and tap send. A report can include your logs, which do contain glucose, insulin, carbs, and your therapy settings, along with any screenshots you attach and, unless you stay anonymous, the contact details you fill in. Reports go to a support server run by the Trio team in the European Union, are kept for 90 days at most and then deleted automatically. You can also delete one yourself at any time under Sent Reports."
+            "state" : "translated",
+            "value" : "« Réglages → Signaler un problème » est indépendant de la télémétrie, et l'envoi n'a lieu que lorsque vous remplissez le formulaire et touchez le bouton d'envoi. Un signalement peut inclure vos logs, qui contiennent bien votre glucose, votre insuline, vos glucides et vos réglages de thérapie, ainsi que les captures d'écran que vous y joignez et, sauf si vous restez anonyme, les coordonnées que vous saisissez. Les signalements sont envoyés à un serveur d'assistance géré par l'équipe Trio dans l'Union européenne, conservés 90 jours au maximum, puis supprimés automatiquement. Vous pouvez aussi en supprimer un vous-même à tout moment dans « Signalements envoyés »."
           }
         },
         "he" : {
@@ -309668,8 +313452,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Settings → Report a Problem is separate from telemetry, and it only sends when you fill in the form and tap send. A report can include your logs, which do contain glucose, insulin, carbs, and your therapy settings, along with any screenshots you attach and, unless you stay anonymous, the contact details you fill in. Reports go to a support server run by the Trio team in the European Union, are kept for 90 days at most and then deleted automatically. You can also delete one yourself at any time under Sent Reports."
+            "state" : "translated",
+            "value" : "Funkcja „Zgłoś problem” (dostępna w ustawieniach) jest niezależna od telemetrii; dane są wysyłane wyłącznie wtedy, gdy wypełnisz formularz i zatwierdzisz wysłanie. Zgłoszenie może zawierać logi (zapisy danych), w których znajdują się informacje o poziomie glikemii, dawkach insuliny, spożyciu węglowodanów oraz ustawieniach terapii. Do zgłoszenia możesz również dołączyć zrzuty ekranu oraz – o ile nie zdecydujesz się na zachowanie anonimowości – podać swoje dane kontaktowe. Zgłoszenia trafiają na serwer wsparcia technicznego obsługiwany przez zespół Trio na terenie Unii Europejskiej; są one przechowywane maksymalnie przez 90 dni, po czym zostają automatycznie usunięte. W każdej chwili możesz również samodzielnie usunąć zgłoszenie w sekcji „Wysłane zgłoszenia”."
           }
         },
         "pt-PT" : {
@@ -309722,8 +313506,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "Settings → Report a Problem is separate from telemetry, and it only sends when you fill in the form and tap send. A report can include your logs, which do contain glucose, insulin, carbs, and your therapy settings, along with any screenshots you attach and, unless you stay anonymous, the contact details you fill in. Reports go to a support server run by the Trio team in the European Union, are kept for 90 days at most and then deleted automatically. You can also delete one yourself at any time under Sent Reports."
+            "state" : "translated",
+            "value" : "「設定」→「回報問題」與遙測資料分享無關，只有在您填寫表單並點選傳送時才會傳送資料。回報內容可能包含您的紀錄，其中包含血糖、胰島素、碳水化合物和治療設定資料，也可能包含您附加的螢幕截圖，以及您填寫的聯絡資訊（除非您選擇匿名）。回報會傳送至由 Trio 團隊在歐盟營運的支援伺服器，最多保留 90 天，之後會自動刪除。您也可以隨時在「已傳送的回報」中自行刪除回報。"
           }
         }
       }
@@ -310427,7 +314211,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partager les rapports de crash anonymes et les données d'utilisation."
+            "value" : "Partager les rapports de plantage anonymes et les données d'utilisation."
           }
         },
         "he" : {
@@ -310955,7 +314739,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Partager uniquement les rapports de crash — aucune donnée d'utilisation."
+            "value" : "Partager uniquement les rapports de plantage — aucune donnée d'utilisation."
           }
         },
         "he" : {
@@ -320225,7 +324009,134 @@
       }
     },
     "Smooth CGM readings using Adaptive Smoothing." : {
-
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Glätten der Glukosewerte mittels Adaptivem Glätten."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lisser les valeurs du CGM à l'aide du lissage adaptatif (Adaptive Smoothing)."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Utjevning av CGM-verdier ved hjelp av adaptiv utjevning."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Wygładzaj odczyty z systemu CGM za pomocą funkcji Adaptive Smoothing."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Smooth CGM readings using Adaptive Smoothing."
+          }
+        }
+      }
     },
     "Smooth CGM readings using exponential smoothing." : {
       "extractionState" : "stale",
@@ -320524,7 +324435,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Smoothing"
+            "value" : "Lissage"
           }
         },
         "he" : {
@@ -353944,7 +357855,134 @@
       }
     },
     "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes." : {
-
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Diese Funktion verwendet Adaptive Glättung, um ein Messrauschen zu reduzieren. Adaptive Glättung ist ein Kalman-Filter, der von AndroidAPS (AAPS) portiert wurde."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Cette fonctionnalité applique le lissage adaptatif (Adaptive Smoothing), un filtre de Kalman porté depuis AndroidAPS (AAPS), aux mesures de votre CGM afin de réduire le bruit. Elle estime à la fois votre niveau de glucose et sa vitesse de variation, et elle apprend le degré de bruit de votre capteur et s'y adapte, de sorte qu'elle suit les véritables variations rapides tout en écartant les pics isolés."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Denne funksjonen bruker «Adaptive Smoothing» – et Kalman-filter hentet fra AndroidAPS (AAPS) – på CGM-målingene dine for å redusere støy. Den estimerer både glukosenivået ditt og hvor raskt det endrer seg; den lærer seg også hvor mye støy sensoren din har, og tilpasser seg dette. Dermed følger den med på reelle, raske endringer, samtidig som den filtrerer bort enkeltstående utslag."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Funkcja ta wykorzystuje mechanizm Adaptive Smoothing – filtr Kalmana zaadaptowany z systemu AndroidAPS (AAPS) – do przetwarzania odczytów z systemu ciągłego monitorowania glikemii (CGM) w celu redukcji szumów. Algorytm szacuje zarówno poziom glikemii, jak i tempo zmian; uczy się również charakterystyki szumów danego sensora i odpowiednio do niej dostosowuje swoje działanie. Dzięki temu system poprawnie odwzorowuje rzeczywiste, gwałtowne zmiany poziomu glikemii, jednocześnie eliminując pojedyncze, przypadkowe skoki odczytów."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "This feature applies Adaptive Smoothing, a Kalman filter ported from AndroidAPS (AAPS), to your CGM readings to reduce noise. It estimates both your glucose level and how fast it is changing, and it learns how noisy your sensor is and adjusts to it, so it follows genuine fast moves while rejecting one-off spikes."
+          }
+        }
+      }
     },
     "This feature can be used to override these therapy settings for a chosen length of time:" : {
       "localizations" : {
@@ -361982,6 +366020,266 @@
         }
       }
     },
+    "Time in Ranges" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tid i målområde"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czas w zakreach"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in Ranges"
+          }
+        }
+      }
+    },
+    "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period." : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tid innenfor målområde benytter internasjonale konsensusgrenser, uavhengig av dine egne målverdier; den nederste raden viser ditt snevre målområde. Basal er gjennomsnittlig total døgndose (TDD) minus bolusdoser. Behandlingsinnstillingene er de gjeldende oppsettene, ikke nødvendigvis de som var i bruk gjennom hele perioden."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Czas w zakresach opiera się na międzynarodowych progach konsensusu, niezależnie od ustawień docelowych; ostatni wiersz to Twój wąski zakres. Dawka bazowa to średnia DDI pomniejszona o bolusy. Ustawienia terapii to aktualne harmonogramy, a nie te używane w całym okresie."
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Time in ranges uses the international consensus thresholds, independent of your target settings; the last row is your tight range. Basal is the average TDD minus boluses. Therapy settings are the current schedules, not the ones in use during the whole period."
+          }
+        }
+      }
+    },
     "Time interval between FPUs." : {
       "localizations" : {
         "bg" : {
@@ -368954,6 +373252,136 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "總計:"
+          }
+        }
+      }
+    },
+    "Trace" : {
+      "localizations" : {
+        "bg" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "he" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "nb-NO" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kurve"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "pt-PT" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "ro" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "uk" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "new",
+            "value" : "Trace"
           }
         }
       }
@@ -378820,7 +383248,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Trio affiche toujours les valeurs basées sur les mesures réelles (brutes) de votre CGM. Le lissage (Smoothing) ne modifie ni vos valeurs réelles ni vos alertes."
+            "value" : "Trio affiche toujours les valeurs basées sur les mesures réelles (brutes) de votre CGM. Le lissage ne modifie ni vos valeurs réelles ni vos alertes."
           }
         },
         "he" : {
@@ -390376,7 +394804,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Benutze dies, wenn die Trio-Komplikationen hinterherhinken. Deine Uhr lässt die Aktualisierung der Komplikation nur ein paar Mal pro Stunde zu, so dass sie veraltete Werte anzeigen kann. Das Kontaktbild hat nicht dieses Limit: Es ändert sich mit jeder neuen Messung.\n\nTrio generiert aus den Daten das Kontaktbild auf deinem iPhone. Du wählst aus, was es zeigt, wie Glucose, Trend, IOB, COB oder die letzte Loop. Füge diesen Kontakt zu einem Zifferblatt mit der Kontakte-Komplikation hinzu."
+            "value" : "Benutze dies, wenn die Trio-Komplikationen hinterherhinken. Deine Uhr lässt die Aktualisierung der Komplikation nur ein paar Mal pro Stunde zu, so dass sie veraltete Werte anzeigen kann. Das Kontaktbild hat dieses Limit nicht: Es ändert sich mit jeder neuen Messung.\n\nTrio generiert aus deinen aktuellen Daten das Kontaktbild auf deinem iPhone. Du wählst aus, was es anzeigt, wie Glucose, Trend, IOB, COB oder der letzte Loop. Füge diesen Kontakt zu deinem Zifferblatt mit der Kontakte-Komplikation hinzu, um das Kontaktbild mit deinen Trio-Daten anzuzeigen."
           }
         },
         "es" : {
@@ -398927,8 +403355,8 @@
         },
         "de" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What telemetry never sends"
+            "state" : "translated",
+            "value" : "Was die Telemetrie nie sendet"
           }
         },
         "es" : {
@@ -398939,8 +403367,8 @@
         },
         "fr" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What telemetry never sends"
+            "state" : "translated",
+            "value" : "Ce que la télémétrie n’envoie jamais"
           }
         },
         "he" : {
@@ -398975,8 +403403,8 @@
         },
         "pl" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What telemetry never sends"
+            "state" : "translated",
+            "value" : "Czego telemetria nigdy nie przesyła"
           }
         },
         "pt-PT" : {
@@ -399029,8 +403457,8 @@
         },
         "zh-Hant" : {
           "stringUnit" : {
-            "state" : "new",
-            "value" : "What telemetry never sends"
+            "state" : "translated",
+            "value" : "遙測資料絕不會傳送的內容"
           }
         }
       }
